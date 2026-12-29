@@ -2,7 +2,7 @@
 
 **Know what you're merging.**
 
-Source-available CLI and MCP server for your coding agents (Claude Code, Codex): plan, build in a locked container, review, and open pull requests with proof of what was checked.
+Open-source CLI and MCP server for your coding agents (Claude Code, Codex): plan, build in a locked container, review, and open pull requests with proof of what was checked.
 
 Hexaship works with the coding agent you already use. You ask for a feature or a fix. Hexaship builds it in a locked container, checks it, and opens a pull request. The pull request has a receipt: what passed, what failed, and what was not checked. Then it waits for your yes.
 
@@ -37,4 +37,4 @@ Agents get no login. Your GitHub login and your AI login stay on your computer, 
 - Site: [hexaship.dev](https://hexaship.dev)
 - Security reports: [SECURITY.md](https://github.com/hexaship/hexaship/blob/main/SECURITY.md)
 
-Free for individuals. Source available under the Functional Source License (FSL-1.1-ALv2). Each release becomes Apache 2.0 after two years.
+Open source under the [Apache License 2.0](https://github.com/hexaship/hexaship/blob/main/LICENSE).
