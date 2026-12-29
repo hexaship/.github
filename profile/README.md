@@ -2,7 +2,7 @@
 
 **Know what you're merging.**
 
-Open-source CLI and MCP server for your coding agents (Claude Code, Codex): plan, build in a locked container, review, and open pull requests with proof of what was checked.
+Source-available CLI and MCP server for your coding agents (Claude Code, Codex): plan, build in a locked container, review, and open pull requests with proof of what was checked.
 
 Hexaship works with the coding agent you already use. You ask for a feature or a fix. Hexaship builds it in a locked container, checks it, and opens a pull request. The pull request has a receipt: what passed, what failed, and what was not checked. Then it waits for your yes.
 
